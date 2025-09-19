@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pablo Méndez — CV</title>
+  <meta name="description" content="Currículum vitae de Pablo Méndez" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--fg:#111827;--muted:#6b7280;--bg:#ffffff;--card:#f8fafc;--accent:#0ea5e9;}
+    @media (prefers-color-scheme: dark){:root{--fg:#e5e7eb;--muted:#9ca3af;--bg:#0b1220;--card:#0f172a;--accent:#38bdf8;}}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;}
+    .container{max-width:900px;margin:40px auto;padding:0 20px;}
+    header{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-bottom:18px}
+    .name{font-size:clamp(28px,5vw,40px);font-weight:800;letter-spacing:-0.02em}
+    .title{font-size:clamp(14px,2.5vw,18px);color:var(--muted)}
+    .links{display:flex;flex-wrap:wrap;gap:10px}
+    .chip{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(148,163,184,.35);padding:8px 12px;border-radius:999px;text-decoration:none;color:inherit}
+    .chip:hover{border-color:var(--accent)}
+    .grid{display:grid;grid-template-columns:280px 1fr;gap:28px}
+    @media(max-width:880px){.grid{grid-template-columns:1fr}}
+    h2{font-size:18px;margin:24px 0 12px 0;text-transform:uppercase;letter-spacing:.12em}
+    section{background:var(--card);border:1px solid rgba(148,163,184,.25);border-radius:16px;padding:18px}
+    ul{margin:8px 0 0 20px}
+    li{margin:6px 0}
+    .item{margin:14px 0}
+    .role{display:flex;align-items:baseline;gap:10px;justify-content:space-between}
+    .role .where{font-weight:700}
+    .role .when{color:var(--muted);font-size:14px}
+    .badge{display:inline-block;background:rgba(14,165,233,.12);border:1px solid rgba(14,165,233,.35);padding:4px 8px;border-radius:999px;font-size:12px;margin:4px 6px 0 0}
+    .muted{color:var(--muted)}
+    footer{margin:28px 0;color:var(--muted);font-size:14px}
+    .btn{display:inline-block;background:var(--accent);color:white;text-decoration:none;padding:10px 14px;border-radius:12px;font-weight:600}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+    @media print{
+      body{background:#fff}
+      header, .actions{display:none}
+      section{border:0;padding:0}
+      .container{max-width:none;margin:0;padding:0}
+      .grid{gap:12px}
+      .badge{border:0}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <div class="name">Pablo Méndez</div>
+        <div class="title">Backend Developer / Tech Lead · Buenos Aires, Argentina</div>
+      </div>
+      <nav class="links">
+        <a class="chip" href="mailto:pablomendev@gmail.com">pablomendev@gmail.com</a>
+        <a class="chip" href="https://linkedin.com/in/pablommendez" target="_blank">LinkedIn</a>
+        <a class="chip" href="https://github.com/pablinho" target="_blank">GitHub</a>
+        <a class="chip" href="cv.pdf" target="_blank">Descargar PDF</a>
+      </nav>
+    </header>
+
+    <div class="grid">
+      <aside>
+        <section>
+          <h2>Resumen</h2>
+          <p class="muted">Backend Developer / Tech Lead con 6 años de experiencia en fintech y servicios IT. Lideré la salida a producción de una tarjeta prepaga, diseñé e implementé un sistema de enrolamiento digital seguro, consentimiento y transacciones pull vía DEBIN, y desarrollé servicios de cobro automático de impuestos. En Rappi, implementé un chat híbrido que combinaba automatización con chat en tiempo real cliente–restaurante.</p>
+        </section>
+        <section>
+          <h2>Habilidades</h2>
+          <div>
+            <span class="badge">C#/.NET</span>
+            <span class="badge">NodeJS</span>
+            <span class="badge">Kotlin</span>
+            <span class="badge">Python</span>
+            <span class="badge">Microservicios</span>
+            <span class="badge">Clean Architecture</span>
+            <span class="badge">Vertical Slice</span>
+            <span class="badge">Azure</span>
+            <span class="badge">Kubernetes</span>
+            <span class="badge">Docker</span>
+            <span class="badge">CI/CD</span>
+            <span class="badge">TDD</span>
+            <span class="badge">OpenTelemetry</span>
+          </div>
+        </section>
+        <section>
+          <h2>Educación</h2>
+          <div class="item">
+            <div class="role"><span class="where">Tecnicatura Universitaria en Informática</span></div>
+            <div class="muted">Universidad Nacional de Hurlingham</div>
+          </div>
+          <div class="item">
+            <div class="role"><span class="where">Formación Profesional</span></div>
+            <div class="muted">Educación IT, CoderHouse (Desarrollo .NET, JavaScript avanzado, NodeJS, Arquitectura avanzada)</div>
+          </div>
+        </section>
+      </aside>
+
+      <main>
+        <section>
+          <h2>Experiencia</h2>
+          <div class="item">
+            <div class="role"><span class="where">Valkimia — Tech Lead / Backend Developer</span><span class="when">04/2023 – Actualidad</span></div>
+            <ul>
+              <li>Lideré la salida a producción de una tarjeta prepaga.</li>
+              <li>Diseñé e implementé un sistema de enrolamiento digital seguro, consentimiento y transacciones pull vía DEBIN.</li>
+              <li>Desarrollé servicios de cobro automático de impuestos.</li>
+              <li>Gestioné equipos de desarrollo con evaluaciones de desempeño, 1:1s y planes de crecimiento profesional.</li>
+            </ul>
+          </div>
+          <div class="item">
+            <div class="role"><span class="where">Rappi — Backend Developer</span><span class="when">07/2022 – 04/2023</span></div>
+            <ul>
+              <li>Implementé un sistema de chat híbrido cliente–restaurante con automatización y chat en tiempo real.</li>
+              <li>Diseñé y desarrollé APIs y bases de datos para servicios de soporte a restaurantes.</li>
+              <li>Participé en la arquitectura de nuevos microservicios.</li>
+              <li>Realicé monitoreo, despliegues a producción y resolución de incidentes críticos.</li>
+            </ul>
+          </div>
+          <div class="item">
+            <div class="role"><span class="where">Varegos SRL — Analista Desarrollador Backend</span><span class="when">02/2021 – 07/2022</span></div>
+            <ul>
+              <li>Lideré la migración de integraciones críticas a IIB 10 y .NET.</li>
+              <li>Desarrollé e integré servicios backend en .NET y NodeJS.</li>
+              <li>Automatizé procesos de integración, reduciendo errores y acelerando entregas.</li>
+              <li>Documenté soluciones y colaboré en el análisis funcional de requerimientos complejos.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2>Skills Técnicos</h2>
+          <ul>
+            <li>Lenguajes & Frameworks: C#/.NET (Core, EF Core), NodeJS (Express/Adonis), Kotlin (Spring Boot), Python</li>
+            <li>Arquitectura: Microservicios, CQRS, Clean Architecture, Vertical Slice Architecture, API Versioning</li>
+            <li>APIs & Seguridad: REST/SOAP, OAuth2 / OpenID Connect</li>
+            <li>Mensajería: Azure Service Bus, Kafka</li>
+            <li>Datos: SQL Server, PostgreSQL, MongoDB, Redis, Firebase Realtime DB</li>
+            <li>Cloud & DevOps: Azure (ACR, Key Vault, Service Bus), Kubernetes, Docker, GitLab CI/CD, Jenkins</li>
+            <li>Testing & Calidad: TDD, pruebas de integración, Postman, automatización de tests</li>
+            <li>Observabilidad: OpenTelemetry, logging estandarizado, métricas y trazas distribuidas</li>
+            <li>Herramientas & Metodologías: Git, Jira, Scrum/Kanban</li>
+          </ul>
+        </section>
+      </main>
+    </div>
+
+    <div class="actions">
+      <a class="btn" href="#" onclick="window.print();return false;">Imprimir / Guardar PDF</a>
+      <a class="btn" href="cv.pdf" target="_blank">Abrir PDF</a>
+    </div>
+
+    <footer>
+      Última actualización: <span id="lastmod"></span>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('lastmod').textContent = new Date(document.lastModified).toLocaleDateString();
+  </script>
+</body>
+</html>
